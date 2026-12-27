@@ -1,6 +1,6 @@
 # Instructions for AI agents
 
-This repository holds 97 skills. A skill is a folder with a `SKILL.md` that tells you how to do one kind of job, plus its scripts. You do not need to read them all.
+This repository holds 98 skills. A skill is a folder with a `SKILL.md` that tells you how to do one kind of job, plus its scripts. You do not need to read them all.
 
 ## Use a skill
 
@@ -25,6 +25,10 @@ It installs to `~/.claude/skills`. For another agent add `--target`, for example
 **Not Claude Code?** Where a skill names a Claude tool, use yours: `AskUserQuestion` means ask the user, `Read` on an image means look at it, `/name` means open that skill, `${CLAUDE_SKILL_DIR}` means the skill's own folder.
 
 A few skills are written in Chinese (most `kling-*`, `video-shotcraft`). Follow them as normal and answer in the user's language.
+
+## Add or change a skill
+
+Only for the repository's owner. Follow [skill-library](skills/manage-library/skill-library/SKILL.md). Never edit the lists by hand: `library.py` writes them from `catalog.json`.
 
 ## Rules
 

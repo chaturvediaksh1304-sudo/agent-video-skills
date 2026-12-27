@@ -7,6 +7,8 @@
   python3 install.py install earshot shorts     single skills
   python3 install.py tools                      yt-dlp, Whisper and Earshot, in a private folder
   python3 install.py check                      what is installed, what is missing
+  python3 install.py sync                       match this repository: add new, update changed, drop removed
+  python3 install.py autoupdate                 run sync every time Claude Code starts (see docs/LIBRARY.md)
 
 Options: --target DIR   skills folder (default ~/.claude/skills)
          --force        replace a skill that is already there (the old one is kept as a backup)
@@ -14,11 +16,13 @@ Options: --target DIR   skills folder (default ~/.claude/skills)
 
 Needs Python 3.9 or newer, on macOS, Windows or Linux. It copies files and runs nothing from them.
 """
-import argparse, json, os, shutil, stat, subprocess, sys, tempfile, time, urllib.parse, urllib.request
+import argparse, hashlib, json, os, shutil, stat, subprocess, sys, tempfile, time, urllib.parse, urllib.request
 from pathlib import Path
 
 HERE = Path(__file__).resolve().parent
 DATA = Path.home() / ".agent-video"
+LIBRARY = DATA / "library"          # the managed clone that sync keeps up to date
+STATE = DATA / "installed.json"     # what this script installed, and which version
 BOOK = json.loads((HERE / "catalog.json").read_text(encoding="utf-8"))
 SKILLS = {s["name"]: s for s in BOOK["skills"]}
 CATEGORIES = {c["id"]: c["title"] for c in BOOK["categories"]}
@@ -63,6 +67,42 @@ def sounds(folder):
         except RuntimeError as e: return f"sounds NOT fetched, run {script} later ({str(e)[-120:]})"
 
 
+def version(folder):
+    """A fingerprint of a skill's files, to notice changes."""
+    h = hashlib.sha256()
+    for f in sorted(p for p in folder.rglob("*") if p.is_file() and "__pycache__" not in p.parts):
+        h.update(f.relative_to(folder).as_posix().encode() + b"\0" + f.read_bytes() + b"\0")
+    return h.hexdigest()
+
+
+def read_state():
+    try: return json.loads(STATE.read_text(encoding="utf-8"))
+    except (OSError, ValueError): return {}
+
+
+def write_state(state):
+    STATE.parent.mkdir(parents=True, exist_ok=True)
+    tmp = STATE.with_suffix(".tmp"); tmp.write_text(json.dumps(state, indent=1, sort_keys=True), encoding="utf-8"); os.replace(tmp, STATE)
+
+
+def set_aside(dest):
+    backup = DATA / "backups" / f"{dest.name}-{time.strftime('%Y%m%d-%H%M%S')}"
+    backup.parent.mkdir(parents=True, exist_ok=True); shutil.move(str(dest), str(backup))
+
+
+def place(name, dest):
+    """Put one skill in place. An older copy is moved to the backups folder first."""
+    s, tmp = SKILLS[name], Path(tempfile.mkdtemp(prefix="agent-video-"))
+    try:
+        src = fetch(s, tmp / "repo") if s["pointer"] else HERE / s["path"]
+        if not (src / "SKILL.md").is_file(): raise RuntimeError("SKILL.md is missing")
+        if dest.exists(): set_aside(dest)
+        dest.parent.mkdir(parents=True, exist_ok=True)
+        shutil.copytree(src, dest, ignore=shutil.ignore_patterns(".git", ".github", "__pycache__"))
+        return sounds(dest)
+    finally: shutil.rmtree(tmp, onerror=unlock)
+
+
 def pick(names):
     if not names or "all" in names: return list(SKILLS)
     out = []
@@ -75,27 +115,56 @@ def pick(names):
 
 
 def install(a):
-    target = Path(a.target).expanduser(); new, kept, failed = [], [], []
+    target = Path(a.target).expanduser(); state = read_state(); new, kept, failed = [], [], []
     for name in pick(a.names):
-        s, dest = SKILLS[name], target / name
-        pointer_only = dest.is_dir() and "This folder is a pointer" in (dest / "SKILL.md").read_text(encoding="utf-8", errors="replace") if (dest / "SKILL.md").is_file() else False
+        dest = target / name; md = dest / "SKILL.md"
+        pointer_only = md.is_file() and "This folder is a pointer" in md.read_text(encoding="utf-8", errors="replace")
         if dest.exists() and not a.force and not pointer_only: kept.append(name); continue
-        tmp = Path(tempfile.mkdtemp(prefix="agent-video-"))
         try:
-            src = fetch(s, tmp / "repo") if s["pointer"] else HERE / s["path"]
-            if not (src / "SKILL.md").is_file(): raise RuntimeError("SKILL.md is missing")
-            if dest.exists():
-                backup = DATA / "backups" / f"{name}-{time.strftime('%Y%m%d-%H%M%S')}"
-                backup.parent.mkdir(parents=True, exist_ok=True); shutil.move(str(dest), str(backup))
-            dest.parent.mkdir(parents=True, exist_ok=True)
-            shutil.copytree(src, dest, ignore=shutil.ignore_patterns(".git", ".github", "__pycache__"))
-            note = sounds(dest); new.append(name)
+            note = place(name, dest); new.append(name); state[str(dest)] = version(HERE / SKILLS[name]["path"])
             print(f"  installed  {name}" + (f"   ({note})" if note else ""), flush=True)
         except (RuntimeError, OSError) as e: failed.append(name); print(f"  FAILED     {name}: {e}")
-        finally: shutil.rmtree(tmp, onerror=unlock)
+    write_state(state)
     print(f"\n{len(new)} installed, {len(kept)} already there, {len(failed)} failed\nFolder: {target}")
     if new: print("Restart your agent so it sees them.")
     if failed: sys.exit("Run the same command again to retry only: " + ", ".join(failed))
+
+
+def sync(a):
+    """Quiet when nothing changed. Never touches a skill that this script did not install."""
+    if HERE == LIBRARY.resolve() and not a.no_pull:
+        try:
+            before = run("git", "rev-parse", "HEAD", cwd=HERE)
+            run("git", "-c", "http.lowSpeedLimit=1000", "-c", "http.lowSpeedTime=15", "fetch", "-q", "--depth", "1", "origin", "HEAD", cwd=HERE)
+            run("git", "reset", "-q", "--hard", "FETCH_HEAD", cwd=HERE)
+            if run("git", "rev-parse", "HEAD", cwd=HERE) != before:   # this script may be newer too
+                sys.exit(subprocess.call([sys.executable, str(HERE / "install.py"), "sync", "--no-pull", "--target", a.target]))
+        except RuntimeError as e: print(f"Skill library: could not check GitHub, using the saved copy ({str(e).strip().splitlines()[0][-120:]})")
+    target = Path(a.target).expanduser(); state = read_state(); added, updated, removed, failed = [], [], [], []
+    for name, s in SKILLS.items():
+        dest = target / name; key = str(dest); want = version(HERE / s["path"])
+        if dest.exists() and state.get(key, want) == want: continue
+        try: (updated if dest.exists() else added).append(name); place(name, dest); state[key] = want
+        except (RuntimeError, OSError) as e:
+            (updated if name in updated else added).remove(name); failed.append(f"{name} ({str(e)[-80:]})")
+    for key in [k for k in state if Path(k).parent == target and Path(k).name not in SKILLS]:
+        if Path(key).exists(): set_aside(Path(key)); removed.append(Path(key).name)
+        del state[key]
+    write_state(state)
+    for word, names in (("added", added), ("updated", updated), ("removed", removed), ("failed", failed)):
+        if names: print(f"Skill library: {word} {len(names)}: {', '.join(names)}")
+
+
+def autoupdate(a):
+    """Add one SessionStart hook to the user's Claude Code settings. Everything else in the file stays."""
+    if HERE != LIBRARY.resolve(): sys.exit(f"Clone this repository to {LIBRARY} first, then run it from there. See docs/LIBRARY.md")
+    f = Path.home() / ".claude" / "settings.json"; f.parent.mkdir(parents=True, exist_ok=True)
+    try: data = json.loads(f.read_text(encoding="utf-8")) if f.is_file() else {}
+    except ValueError: sys.exit(f"{f} is not valid JSON. Fix it first; nothing was changed.")
+    starts = data.setdefault("hooks", {}).setdefault("SessionStart", [])
+    if any(str(HERE / "install.py") in h.get("command", "") for g in starts for h in g.get("hooks", [])): print("Already on."); return
+    starts.append({"matcher": "startup|resume", "hooks": [{"type": "command", "command": f'"{sys.executable}" "{HERE / "install.py"}" sync', "timeout": 120}]})
+    f.write_text(json.dumps(data, indent=2) + "\n", encoding="utf-8"); print(f"On. Added to {f}")
 
 
 def tools(a):
@@ -135,9 +204,10 @@ def show(a):
 if __name__ == "__main__":
     for s in (sys.stdout, sys.stderr): s.reconfigure(encoding="utf-8", errors="replace")
     p = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
-    p.add_argument("command", choices=["list", "install", "tools", "check"]); p.add_argument("names", nargs="*")
+    p.add_argument("command", choices=["list", "install", "tools", "check", "sync", "autoupdate"]); p.add_argument("names", nargs="*")
     p.add_argument("--target", default=str(Path.home() / ".claude" / "skills"))
     p.add_argument("--force", action="store_true"); p.add_argument("--full", action="store_true")
+    p.add_argument("--no-pull", action="store_true", help=argparse.SUPPRESS)
     a = p.parse_args()
-    try: {"list": show, "install": install, "tools": tools, "check": check}[a.command](a)
+    try: {"list": show, "install": install, "tools": tools, "check": check, "sync": sync, "autoupdate": autoupdate}[a.command](a)
     except BrokenPipeError: os.dup2(os.open(os.devnull, os.O_WRONLY), sys.stdout.fileno())

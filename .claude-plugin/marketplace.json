@@ -4,7 +4,7 @@
     "name": "chaturvediaksh1304-sudo"
   },
   "metadata": {
-    "description": "97 skills for video, sound, captions, YouTube and design"
+    "description": "98 skills for video, sound, captions, YouTube and design"
   },
   "plugins": [
     {
@@ -182,6 +182,15 @@
         "./humanizer",
         "./d-school",
         "./find-skills"
+      ]
+    },
+    {
+      "name": "manage-library",
+      "description": "Add, update and sync the skills in this repository",
+      "source": "./skills/manage-library",
+      "strict": false,
+      "skills": [
+        "./skill-library"
       ]
     }
   ]

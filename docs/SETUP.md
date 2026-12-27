@@ -49,11 +49,7 @@ python3 install.py tools
 
 ## Cloud sessions
 
-Cloud containers are wiped after each session. To have the skills every time, put this in the environment's setup script:
-
-```bash
-git clone --depth 1 https://github.com/chaturvediaksh1304-sudo/agent-video-skills.git /tmp/skills && python3 /tmp/skills/install.py install || true
-```
+Cloud containers are wiped after each session. [LIBRARY.md](LIBRARY.md) has the lines that give every new session all the skills and keep them current.
 
 Sites the network settings must allow, beyond GitHub, npm and PyPI:
 

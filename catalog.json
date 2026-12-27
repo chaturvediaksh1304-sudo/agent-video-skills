@@ -1,4 +1,5 @@
 {
+ "repository": "chaturvediaksh1304-sudo/agent-video-skills",
  "categories": [
   {
    "id": "make-videos",
@@ -49,6 +50,11 @@
    "id": "writing-and-ideas",
    "title": "Writing and ideas",
    "about": "Hooks, human-sounding text, brainstorming, finding more skills."
+  },
+  {
+   "id": "manage-library",
+   "title": "Manage this library",
+   "about": "Add, update and sync the skills in this repository"
   }
  ],
  "skills": [
@@ -1214,6 +1220,18 @@
    "commit": "cf40f6eb937e8ec9212250622e95d59b276f6802",
    "source_path": "skills/find-skills",
    "licence": "MIT",
+   "pointer": false
+  },
+  {
+   "name": "skill-library",
+   "category": "manage-library",
+   "path": "skills/manage-library/skill-library",
+   "what": "Add skills to the library and keep every session in step with it",
+   "needs": "",
+   "source": null,
+   "commit": null,
+   "source_path": null,
+   "licence": "MIT (this repository)",
    "pointer": false
   }
  ]

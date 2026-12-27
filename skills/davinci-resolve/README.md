@@ -2,7 +2,7 @@
 
 A first-pass editor inside DaVinci Resolve Studio. Non-commercial licence.
 
-**Licence: non-commercial.** Do not use this group for paid client work.
+**Non-commercial licence:** all of them. Not for paid client work.
 
 | Skill | Use it for | Needs |
 |---|---|---|

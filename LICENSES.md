@@ -2,8 +2,9 @@
 
 Each skill keeps the licence its author gave it. The licence text is in the skill's folder where the author supplied one.
 
-Written for this collection and MIT licensed (see [LICENSE](LICENSE)): `video-studio`, `openverse-audio`, `hook-forge`, `install.py` and the guides in `docs/`.
+Written for this collection and MIT licensed (see [LICENSE](LICENSE)): `video-studio`, `openverse-audio`, `hook-forge`, `skill-library`, `install.py`, `library.py` and the guides in `docs/`.
 
+<!-- sources -->
 | Original repository | Licence | Skills |
 |---|---|---|
 | [heygen-com/hyperframes](https://github.com/heygen-com/hyperframes/tree/f9fe2b9a8c9678562765aa752e2aef1a30fdae91) | Apache-2.0 | hyperframes, hyperframes-cli, hyperframes-registry, media-use, figma, slideshow, style-sampling, reverse-any-video, remotion-to-hyperframes, agent-wrapped |
@@ -34,6 +35,7 @@ Written for this collection and MIT licensed (see [LICENSE](LICENSE)): `video-st
 | [oso95/scroll-world](https://github.com/oso95/scroll-world/tree/71cc36d3bb150248ae36a2c552f9cbf88802a79c) | MIT | scroll-world |
 | [blader/humanizer](https://github.com/blader/humanizer/tree/772ddef05eaca885ea74a24eb3ff56c96a200a3b) | MIT | humanizer |
 | [vercel-labs/skills](https://github.com/vercel-labs/skills/tree/cf40f6eb937e8ec9212250622e95d59b276f6802) | MIT | find-skills |
+<!-- /sources -->
 
 **Non-commercial:** the `davinci-resolve` group. Also the written guides of `lemo-opuscar`; its author allows commercial films made with them, but not reselling the guides.
 

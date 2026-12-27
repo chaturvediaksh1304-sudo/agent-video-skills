@@ -2,7 +2,7 @@
 
 Transcribe, time, translate, convert and burn in captions.
 
-↗ is a pointer: the author gave no licence, so the files come from the original when you install.
+↗ is a pointer: the author gave no licence that allows a copy, so `install.py` gets the files from the original.
 
 | Skill | Use it for | Needs |
 |---|---|---|

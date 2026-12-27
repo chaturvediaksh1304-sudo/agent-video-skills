@@ -1,6 +1,6 @@
 # Agent video skills
 
-97 skills that teach an AI agent to make and edit video, design sound, write captions, run a YouTube channel and make graphics. Sorted by what they do. Works with Claude Code, Codex, Cursor and any agent that can read files.
+98 skills that teach an AI agent to make and edit video, design sound, write captions, run a YouTube channel and make graphics. Sorted by what they do. Works with Claude Code, Codex, Cursor and any agent that can read files.
 
 **Give an agent this link and say:** "Read AGENTS.md in this repository, then use the right skill for my job."
 
@@ -38,6 +38,7 @@ python3 agent-video-skills/install.py install
 
 ## Categories
 
+<!-- categories -->
 | Category | Skills | What for |
 |---|---|---|
 | [Make videos from code](skills/make-videos/README.md) | 20 | Launch films, product demos, explainers, animated B-roll and 99 art styles, all rendered from code. |
@@ -50,6 +51,8 @@ python3 agent-video-skills/install.py install
 | [Run a YouTube channel](skills/youtube/README.md) | 11 | Ideas, scripts, titles, thumbnails, chapters, shorts and retention. |
 | [Graphics and web design](skills/design/README.md) | 8 | Posters, interfaces, generative art, themes, charts and scroll-through worlds. |
 | [Writing and ideas](skills/writing-and-ideas/README.md) | 4 | Hooks, human-sounding text, brainstorming, finding more skills. |
+| [Manage this library](skills/manage-library/README.md) | 1 | Add, update and sync the skills in this repository |
+<!-- /categories -->
 
 ## Guides
 
@@ -57,15 +60,17 @@ python3 agent-video-skills/install.py install
 - [Styles](docs/STYLES.md): 18 reel styles, 99 film styles, 124 shot types
 - [Workflows](docs/WORKFLOWS.md): promo, reel, shorts, sound, podcast, YouTube, AI clips
 - [Setup and known traps](docs/SETUP.md)
+- [Your own library: automatic updates and adding skills](docs/LIBRARY.md)
 - [Connectors, sound sources and keys](docs/CONNECTORS.md)
 
 ## Every skill
 
+<!-- skills -->
 ### [Make videos from code](skills/make-videos/README.md)
 
 Launch films, product demos, explainers, animated B-roll and 99 art styles, all rendered from code.
 
-↗ is a pointer: the author gave no licence, so the files come from the original when you install.
+↗ is a pointer: the author gave no licence that allows a copy, so `install.py` gets the files from the original.
 
 | Skill | Use it for | Needs |
 |---|---|---|
@@ -109,7 +114,7 @@ Cut, tighten, reframe, grade and restyle recordings; turn long videos into short
 
 Transcribe, time, translate, convert and burn in captions.
 
-↗ is a pointer: the author gave no licence, so the files come from the original when you install.
+↗ is a pointer: the author gave no licence that allows a copy, so `install.py` gets the files from the original.
 
 | Skill | Use it for | Needs |
 |---|---|---|
@@ -126,7 +131,7 @@ Transcribe, time, translate, convert and burn in captions.
 
 Make or find sounds, score a video, clean speech, mix and hit the right loudness.
 
-↗ is a pointer: the author gave no licence, so the files come from the original when you install.
+↗ is a pointer: the author gave no licence that allows a copy, so `install.py` gets the files from the original.
 
 | Skill | Use it for | Needs |
 |---|---|---|
@@ -175,7 +180,7 @@ Kling prompts and pipelines, open-source video models, image to 3D, CAD.
 
 A first-pass editor inside DaVinci Resolve Studio. Non-commercial licence.
 
-**Licence: non-commercial.** Do not use this group for paid client work.
+**Non-commercial licence:** all of them. Not for paid client work.
 
 | Skill | Use it for | Needs |
 |---|---|---|
@@ -235,6 +240,15 @@ Hooks, human-sounding text, brainstorming, finding more skills.
 | [humanizer](skills/writing-and-ideas/humanizer/SKILL.md) | Remove AI habits from writing |  |
 | [d-school](skills/writing-and-ideas/d-school/SKILL.md) | Brainstorming and design-thinking sessions |  |
 | [find-skills](skills/writing-and-ideas/find-skills/SKILL.md) | Find and vet other skills |  |
+
+### [Manage this library](skills/manage-library/README.md)
+
+Add, update and sync the skills in this repository
+
+| Skill | Use it for | Needs |
+|---|---|---|
+| [skill-library](skills/manage-library/skill-library/SKILL.md) | Add skills to the library and keep every session in step with it |  |
+<!-- /skills -->
 
 ## Licences
 

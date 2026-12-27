@@ -2,7 +2,7 @@
 
 Launch films, product demos, explainers, animated B-roll and 99 art styles, all rendered from code.
 
-↗ is a pointer: the author gave no licence, so the files come from the original when you install.
+↗ is a pointer: the author gave no licence that allows a copy, so `install.py` gets the files from the original.
 
 | Skill | Use it for | Needs |
 |---|---|---|
