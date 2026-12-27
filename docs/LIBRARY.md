@@ -26,6 +26,7 @@ python3 ~/.agent-video/library/install.py sync && python3 ~/.agent-video/library
 - Leaves alone any skill it did not install.
 - Moves the old copy to `~/.agent-video/backups` before replacing anything.
 - Says nothing when nothing changed. With no internet it uses the saved copy.
+- Puts back files that went missing from a skill it installed. Files you edited stay as they are. For the three skills that are only links to their author's repository, it notices only a missing `SKILL.md`.
 
 To turn it off, delete the `install.py sync` entry in `~/.claude/settings.json`.
 

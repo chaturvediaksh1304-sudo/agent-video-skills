@@ -7,7 +7,7 @@
   python3 install.py install earshot shorts     single skills
   python3 install.py tools                      yt-dlp, Whisper and Earshot, in a private folder
   python3 install.py check                      what is installed, what is missing
-  python3 install.py sync                       match this repository: add new, update changed, drop removed
+  python3 install.py sync                       match this repository: add new, update changed, put back missing files, drop removed
   python3 install.py autoupdate                 run sync every time Claude Code starts (see docs/LIBRARY.md)
 
 Options: --target DIR   skills folder (default ~/.claude/skills)
@@ -103,6 +103,19 @@ def place(name, dest):
     finally: shutil.rmtree(tmp, onerror=unlock)
 
 
+def repair(name, dest):
+    """Put back files that went missing from an installed skill. Files that are still there are left as they are."""
+    s, src = SKILLS[name], HERE / SKILLS[name]["path"]
+    if s["pointer"]:   # its files are not in this repository, so only a lost SKILL.md can be noticed
+        if (dest / "SKILL.md").is_file(): return False
+        place(name, dest); return True
+    lost = [f for f in src.rglob("*") if f.is_file() and not {".git", ".github", "__pycache__"} & set(f.relative_to(src).parts)
+            and not os.path.lexists(dest / f.relative_to(src))]
+    for f in lost:
+        to = dest / f.relative_to(src); to.parent.mkdir(parents=True, exist_ok=True); shutil.copy2(f, to)
+    return bool(lost)
+
+
 def pick(names):
     if not names or "all" in names: return list(SKILLS)
     out = []
@@ -140,10 +153,14 @@ def sync(a):
             if run("git", "rev-parse", "HEAD", cwd=HERE) != before:   # this script may be newer too
                 sys.exit(subprocess.call([sys.executable, str(HERE / "install.py"), "sync", "--no-pull", "--target", a.target]))
         except RuntimeError as e: print(f"Skill library: could not check GitHub, using the saved copy ({str(e).strip().splitlines()[0][-120:]})")
-    target = Path(a.target).expanduser(); state = read_state(); added, updated, removed, failed = [], [], [], []
+    target = Path(a.target).expanduser(); state = read_state(); added, updated, repaired, removed, failed = [], [], [], [], []
     for name, s in SKILLS.items():
         dest = target / name; key = str(dest); want = version(HERE / s["path"])
-        if dest.exists() and state.get(key, want) == want: continue
+        if dest.exists() and state.get(key, want) == want:
+            try:
+                if key in state and repair(name, dest): repaired.append(name)
+            except (RuntimeError, OSError) as e: failed.append(f"{name} ({str(e)[-80:]})")
+            continue
         try: (updated if dest.exists() else added).append(name); place(name, dest); state[key] = want
         except (RuntimeError, OSError) as e:
             (updated if name in updated else added).remove(name); failed.append(f"{name} ({str(e)[-80:]})")
@@ -151,7 +168,7 @@ def sync(a):
         if Path(key).exists(): set_aside(Path(key)); removed.append(Path(key).name)
         del state[key]
     write_state(state)
-    for word, names in (("added", added), ("updated", updated), ("removed", removed), ("failed", failed)):
+    for word, names in (("added", added), ("updated", updated), ("repaired", repaired), ("removed", removed), ("failed", failed)):
         if names: print(f"Skill library: {word} {len(names)}: {', '.join(names)}")
 
 
