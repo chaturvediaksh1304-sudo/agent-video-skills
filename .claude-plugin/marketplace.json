@@ -1,0 +1,188 @@
+{
+  "name": "agent-video-skills",
+  "owner": {
+    "name": "chaturvediaksh1304-sudo"
+  },
+  "metadata": {
+    "description": "97 skills for video, sound, captions, YouTube and design"
+  },
+  "plugins": [
+    {
+      "name": "make-videos",
+      "description": "Launch films, product demos, explainers, animated B-roll and 99 art styles, all rendered from code.",
+      "source": "./skills/make-videos",
+      "strict": false,
+      "skills": [
+        "./hyperframes",
+        "./hyperframes-cli",
+        "./hyperframes-registry",
+        "./media-use",
+        "./figma",
+        "./slideshow",
+        "./style-sampling",
+        "./reverse-any-video",
+        "./remotion-to-hyperframes",
+        "./agent-wrapped",
+        "./explainer-default",
+        "./explainer-engaging",
+        "./explainer-high-energy",
+        "./motion-broll",
+        "./remotion-motion-graphics",
+        "./video-shotcraft",
+        "./lemo-opuscar",
+        "./manim-video",
+        "./studio-motion-graphics",
+        "./hyperframes-to-after-effects"
+      ]
+    },
+    {
+      "name": "edit-videos",
+      "description": "Cut, tighten, reframe, grade and restyle recordings; turn long videos into shorts.",
+      "source": "./skills/edit-videos",
+      "strict": false,
+      "skills": [
+        "./video-studio",
+        "./video-use",
+        "./cut-video",
+        "./clipify",
+        "./shorts",
+        "./color-grade",
+        "./object-separation",
+        "./studio-editing-and-export"
+      ]
+    },
+    {
+      "name": "captions",
+      "description": "Transcribe, time, translate, convert and burn in captions.",
+      "source": "./skills/captions",
+      "strict": false,
+      "skills": [
+        "./transcripts-captions",
+        "./omnicaptions-transcribe",
+        "./omnicaptions-LaiCut",
+        "./omnicaptions-convert",
+        "./omnicaptions-translate",
+        "./omnicaptions-download",
+        "./caption-clip",
+        "./studio-captions-and-subtitles"
+      ]
+    },
+    {
+      "name": "sound",
+      "description": "Make or find sounds, score a video, clean speech, mix and hit the right loudness.",
+      "source": "./skills/sound",
+      "strict": false,
+      "skills": [
+        "./earshot",
+        "./real-sound",
+        "./real-sfx",
+        "./sound-effects",
+        "./openverse-audio",
+        "./podcast-cleanup",
+        "./podcast-publishing",
+        "./interview-multitrack",
+        "./loudness-delivery",
+        "./audiobook-acx",
+        "./studio-voice-and-audio"
+      ]
+    },
+    {
+      "name": "watch-videos",
+      "description": "Let an agent see a video: frames, transcript, pacing, hook.",
+      "source": "./skills/watch-videos",
+      "strict": false,
+      "skills": [
+        "./watch",
+        "./watch-video",
+        "./video-perception"
+      ]
+    },
+    {
+      "name": "ai-video",
+      "description": "Kling prompts and pipelines, open-source video models, image to 3D, CAD.",
+      "source": "./skills/ai-video",
+      "strict": false,
+      "skills": [
+        "./kling-prompt-quality-gate",
+        "./kling-prompt-post-enhance",
+        "./kling-cross-shot-consistency-prompt",
+        "./kling-character-image-pipeline",
+        "./kling-character-image-workflow",
+        "./kling-duration-rounding",
+        "./kling-lipsync-mv-assembly",
+        "./kling-turbo-trial-video-pipeline",
+        "./kling-api-balance-query",
+        "./kling-cli-install-china",
+        "./studio-ai-video-and-splatting",
+        "./studio-3d-and-cad"
+      ]
+    },
+    {
+      "name": "davinci-resolve",
+      "description": "A first-pass editor inside DaVinci Resolve Studio. Non-commercial licence.",
+      "source": "./skills/davinci-resolve",
+      "strict": false,
+      "skills": [
+        "./video-editor-setup",
+        "./edit-video",
+        "./rough-cut",
+        "./vlog-pacing",
+        "./broll",
+        "./captions",
+        "./motion-overlays",
+        "./figma-roundtrip",
+        "./music-and-sound",
+        "./voice-and-audio",
+        "./youtube-export",
+        "./resolve-scripting"
+      ]
+    },
+    {
+      "name": "youtube",
+      "description": "Ideas, scripts, titles, thumbnails, chapters, shorts and retention.",
+      "source": "./skills/youtube",
+      "strict": false,
+      "skills": [
+        "./yt-viral",
+        "./yt-plan",
+        "./yt-script",
+        "./yt-package",
+        "./yt-edit",
+        "./yt-shorts",
+        "./yt-seo",
+        "./yt-chapters",
+        "./yt-comment",
+        "./yt-retention",
+        "./yt-audit"
+      ]
+    },
+    {
+      "name": "design",
+      "description": "Posters, interfaces, generative art, themes, charts and scroll-through worlds.",
+      "source": "./skills/design",
+      "strict": false,
+      "skills": [
+        "./canvas-design",
+        "./frontend-design",
+        "./apple-design",
+        "./algorithmic-art",
+        "./theme-factory",
+        "./slack-gif-creator",
+        "./tufte-viz",
+        "./scroll-world"
+      ]
+    },
+    {
+      "name": "writing-and-ideas",
+      "description": "Hooks, human-sounding text, brainstorming, finding more skills.",
+      "source": "./skills/writing-and-ideas",
+      "strict": false,
+      "skills": [
+        "./hook-forge",
+        "./humanizer",
+        "./d-school",
+        "./find-skills"
+      ]
+    }
+  ]
+}
