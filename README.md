@@ -59,6 +59,7 @@ python3 agent-video-skills/install.py install
 
 - [Which skill for which job](docs/WHICH-SKILL.md): start here if you are unsure
 - [Styles](docs/STYLES.md): 18 reel styles, 99 film styles, 124 shot types
+- [Motion design and asset links](docs/MOTION-AND-ASSETS.md): ideas, animations, footage, fonts, icons, sound
 - [Workflows](docs/WORKFLOWS.md): promo, reel, shorts, sound, podcast, YouTube, AI clips
 - [Setup and known traps](docs/SETUP.md)
 - [Your own library: automatic updates and adding skills](docs/LIBRARY.md)

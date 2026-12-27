@@ -6,6 +6,7 @@ Pick one route. Several skills overlap, and running two at once makes a mess.
 |---|---|---|
 | "Edit my clip / make a reel" (own footage) | video-editor on a computer: animated graphics and a review page. video-studio in the cloud, or for something quick | One of 18 styles. style-menu shows them moving |
 | "Make a promo / launch video" | hyperframes, type `launch` | sound: earshot, then [workflow A](WORKFLOWS.md) |
+| "Find motion ideas, footage, fonts or icons" | No skill needed | [Motion design and asset links](MOTION-AND-ASSETS.md) |
 | "Quick hype teaser" | explainer-high-energy | |
 | "Show how my product works" | explainer-default, or explainer-engaging for one flowing shot | |
 | "Make it in the style of..." an art style | lemo-opuscar | [Styles](STYLES.md) |

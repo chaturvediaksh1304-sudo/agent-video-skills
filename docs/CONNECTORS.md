@@ -24,6 +24,8 @@ In Claude: [claude.ai/customize/connectors](https://claude.ai/customize/connecto
 | [Mixkit](https://mixkit.co) | Free to use in videos. Do not share the files themselves |
 | [Wikimedia Commons](https://commons.wikimedia.org) | Per file |
 
+More places, for motion design, footage, fonts and icons: [Motion design and asset links](MOTION-AND-ASSETS.md)
+
 **Official pages:** [HyperFrames](https://github.com/heygen-com/hyperframes) · [Remotion](https://www.remotion.dev) · [Manim](https://www.manim.community) · [ffmpeg](https://ffmpeg.org) · [yt-dlp](https://github.com/yt-dlp/yt-dlp) · [Skills directory](https://skills.sh) · [Claude Code skills](https://code.claude.com/docs/en/skills)
 
 **Keys some skills ask for.** Set them as environment variables, never in a file you share: `ELEVENLABS_API_KEY`, `GEMINI_API_KEY`, `DEEPGRAM_API_KEY`, `GROQ_API_KEY`, `KLING_ACCESS_KEY`, `KLING_SECRET_KEY`, `FAL_KEY`, `FIGMA_TOKEN`. Nothing in the core set needs one, except video-use.
