@@ -1,0 +1,74 @@
+{
+ "id": "arcade",
+ "name": "Arcade",
+ "group": "Playful",
+ "about": "Chunky pixel-screen type in green on black, with the video as the game window.",
+ "best_for": "Gaming, tech clubs, countdowns",
+ "size": [
+  1080,
+  1920
+ ],
+ "fps": 30,
+ "colors": {
+  "bg": "#07110A",
+  "accent": "#3DF56B",
+  "ink": "#E6FFE9",
+  "dark": "#07110A",
+  "panel": "#0F2415"
+ },
+ "fonts": {
+  "display": "VT323",
+  "body": "VT323"
+ },
+ "zone": {
+  "x": 60,
+  "y": 120,
+  "w": 960,
+  "h": 360
+ },
+ "captions": {
+  "max_words": 3,
+  "width": 940,
+  "outline": 0,
+  "shadow": 0,
+  "font": "VT323",
+  "size": 128,
+  "y": 1690,
+  "color": "#E6FFE9",
+  "active": "#3DF56B",
+  "case": "upper"
+ },
+ "music": {
+  "gain_db": -9,
+  "duck": true,
+  "smooth": true,
+  "fade_out": 1.8
+ },
+ "preview": [
+  "question",
+  {
+   "tag": "Level 1",
+   "lead": "Who is more likely to",
+   "text": "win finals week?"
+  }
+ ],
+ "frame": {
+  "x": 60,
+  "y": 540,
+  "w": 960,
+  "h": 1000,
+  "radius": 0,
+  "border": 8
+ },
+ "caps": true,
+ "tracking": ".02em",
+ "big": 170,
+ "radius": 0,
+ "name_y": 1340,
+ "scrim": 0,
+ "shadow": false,
+ "speed": 0.7,
+ "ease": "steps(5)",
+ "med": 104,
+ "lead": 58
+}

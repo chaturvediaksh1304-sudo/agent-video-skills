@@ -1,0 +1,58 @@
+{
+ "id": "split-explainer",
+ "name": "Split Explainer",
+ "group": "New styles",
+ "about": "Graphics on the top half, the speaker on the bottom half, captions on the seam.",
+ "best_for": "Teaching something step by step",
+ "size": [
+  1080,
+  1920
+ ],
+ "fps": 30,
+ "colors": {
+  "bg": "#0E1B2C",
+  "accent": "#5CE1C6",
+  "ink": "#F4F8FB",
+  "dark": "#0A1420",
+  "panel": "#1B2E45"
+ },
+ "fonts": {
+  "display": "Poppins Black",
+  "body": "Poppins SemiBold"
+ },
+ "zone": {
+  "x": 60,
+  "y": 150,
+  "w": 960,
+  "h": 720
+ },
+ "captions": {
+  "font": "Poppins Black",
+  "size": 62,
+  "y": 960,
+  "width": 900,
+  "max_words": 3,
+  "color": "#0A1420",
+  "mode": "block",
+  "box": "#F4F8FB",
+  "pad": 20,
+  "pop": false
+ },
+ "music": {
+  "gain_db": -9,
+  "duck": true,
+  "smooth": true,
+  "fade_out": 1.8
+ },
+ "frame": {
+  "x": 0,
+  "y": 960,
+  "w": 1080,
+  "h": 960
+ },
+ "focus_y": 0.3,
+ "name_y": 1700,
+ "big": 108,
+ "scrim": 0,
+ "shadow": false
+}

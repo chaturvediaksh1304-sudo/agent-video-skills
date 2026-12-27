@@ -4,7 +4,7 @@
     "name": "chaturvediaksh1304-sudo"
   },
   "metadata": {
-    "description": "98 skills for video, sound, captions, YouTube and design"
+    "description": "112 skills for video, sound, captions, YouTube and design"
   },
   "plugins": [
     {
@@ -42,6 +42,8 @@
       "strict": false,
       "skills": [
         "./video-studio",
+        "./video-editor",
+        "./style-menu",
         "./video-use",
         "./cut-video",
         "./clipify",
@@ -93,6 +95,7 @@
       "strict": false,
       "skills": [
         "./watch",
+        "./claude-video",
         "./watch-video",
         "./video-perception"
       ]
@@ -115,6 +118,25 @@
         "./kling-cli-install-china",
         "./studio-ai-video-and-splatting",
         "./studio-3d-and-cad"
+      ]
+    },
+    {
+      "name": "higgsfield",
+      "description": "AI clips, presenters, thumbnails, product photos and brand looks made with Higgsfield. **Costs credits:** show the price and any upload first, and wait for a yes.",
+      "source": "./skills/higgsfield",
+      "strict": false,
+      "skills": [
+        "./higgsfield",
+        "./short-studio",
+        "./higgsfield-generate",
+        "./higgsfield-faceless-video",
+        "./higgsfield-video-explainer",
+        "./higgsfield-youtube-thumbnail",
+        "./higgsfield-soul-id",
+        "./higgsfield-brandkit",
+        "./higgsfield-product-photoshoot",
+        "./higgsfield-marketplace-cards",
+        "./higgsfield-websites"
       ]
     },
     {

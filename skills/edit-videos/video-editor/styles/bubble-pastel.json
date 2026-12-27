@@ -1,0 +1,68 @@
+{
+ "id": "bubble-pastel",
+ "name": "Bubble Pastel",
+ "group": "Playful",
+ "about": "Chunky rounded letters on soft lavender with a mint frame. Friendly and light.",
+ "best_for": "Welcome week, clubs, announcements",
+ "size": [
+  1080,
+  1920
+ ],
+ "fps": 30,
+ "colors": {
+  "bg": "#D9CCF5",
+  "accent": "#1F7A5C",
+  "ink": "#33215C",
+  "dark": "#FFFFFF",
+  "panel": "#FFFFFF"
+ },
+ "fonts": {
+  "display": "Titan One",
+  "body": "Poppins SemiBold"
+ },
+ "zone": {
+  "x": 60,
+  "y": 110,
+  "w": 960,
+  "h": 330
+ },
+ "captions": {
+  "max_words": 3,
+  "width": 940,
+  "outline": 0,
+  "shadow": 0,
+  "font": "Titan One",
+  "size": 80,
+  "y": 1680,
+  "color": "#33215C",
+  "active": "#1F7A5C"
+ },
+ "music": {
+  "gain_db": -9,
+  "duck": true,
+  "smooth": true,
+  "fade_out": 1.8
+ },
+ "preview": [
+  "hook",
+  {
+   "tag": "Welcome week",
+   "line1": "Meet your",
+   "line2": "new favourites"
+  }
+ ],
+ "frame": {
+  "x": 70,
+  "y": 490,
+  "w": 940,
+  "h": 1050,
+  "radius": 70,
+  "border": 12
+ },
+ "big": 112,
+ "radius": 44,
+ "name_y": 1330,
+ "scrim": 0,
+ "shadow": false,
+ "ease": "back.out(1.6)"
+}

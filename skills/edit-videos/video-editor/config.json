@@ -1,0 +1,8 @@
+{
+ "toolroot": "",
+ "default_style": "clean-fullscreen",
+ "port": 4870,
+ "whisper_model": "medium.en",
+ "samples": {},
+ "sample_image": ""
+}

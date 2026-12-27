@@ -1,6 +1,6 @@
 # Instructions for AI agents
 
-This repository holds 98 skills. A skill is a folder with a `SKILL.md` that tells you how to do one kind of job, plus its scripts. You do not need to read them all.
+This repository holds 112 skills. A skill is a folder with a `SKILL.md` that tells you how to do one kind of job, plus its scripts. You do not need to read them all.
 
 ## Use a skill
 

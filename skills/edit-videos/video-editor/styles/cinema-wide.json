@@ -1,0 +1,68 @@
+{
+ "id": "cinema-wide",
+ "name": "Cinema Wide",
+ "group": "Polished and technical",
+ "about": "A wide 16:9 picture on black with quiet serif captions underneath, like a film still.",
+ "best_for": "Landscape footage, stories, trailers",
+ "size": [
+  1080,
+  1920
+ ],
+ "fps": 30,
+ "colors": {
+  "bg": "#000000",
+  "accent": "#D8B56A",
+  "ink": "#F5F1E8",
+  "dark": "#000000",
+  "panel": "#16140F"
+ },
+ "fonts": {
+  "display": "DM Serif Display",
+  "body": "Poppins SemiBold"
+ },
+ "zone": {
+  "x": 80,
+  "y": 250,
+  "w": 920,
+  "h": 310
+ },
+ "captions": {
+  "max_words": 6,
+  "width": 940,
+  "outline": 0,
+  "shadow": 0,
+  "font": "DM Serif Display",
+  "size": 62,
+  "y": 1370,
+  "color": "#F5F1E8",
+  "mode": "block",
+  "pop": false
+ },
+ "music": {
+  "gain_db": -9,
+  "duck": true,
+  "smooth": true,
+  "fade_out": 1.8
+ },
+ "preview": [
+  "hook",
+  {
+   "tag": "",
+   "line1": "Two presidents.",
+   "line2": "One table."
+  }
+ ],
+ "frame": {
+  "x": 0,
+  "y": 656,
+  "w": 1080,
+  "h": 608
+ },
+ "big": 110,
+ "radius": 2,
+ "name_y": 1130,
+ "scrim": 0,
+ "shadow": false,
+ "speed": 1.4,
+ "ease": "power2.out"
+}

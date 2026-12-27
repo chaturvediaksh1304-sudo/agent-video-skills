@@ -32,6 +32,11 @@
    "about": "Kling prompts and pipelines, open-source video models, image to 3D, CAD."
   },
   {
+   "id": "higgsfield",
+   "title": "Higgsfield AI images and video",
+   "about": "AI clips, presenters, thumbnails, product photos and brand looks made with Higgsfield. **Costs credits:** show the price and any upload first, and wait for a yes."
+  },
+  {
    "id": "davinci-resolve",
    "title": "DaVinci Resolve editing",
    "about": "A first-pass editor inside DaVinci Resolve Studio. Non-commercial licence."
@@ -304,6 +309,30 @@
    "path": "skills/edit-videos/video-studio",
    "what": "Reels, shorts and interviews in 18 ready styles, captions, music, HDR phone footage, Higgsfield clips. First choice for your own recordings",
    "needs": "faster-whisper for captions",
+   "source": null,
+   "commit": null,
+   "source_path": null,
+   "licence": "MIT (this repository)",
+   "pointer": false
+  },
+  {
+   "name": "video-editor",
+   "category": "edit-videos",
+   "path": "skills/edit-videos/video-editor",
+   "what": "The full editor for your own recordings: rough cut, storyboard, 26 animated graphics, 18 styles, captions, music, and a review page where you approve each step",
+   "needs": "`ve.py setup`, about 5 GB, on a computer",
+   "source": null,
+   "commit": null,
+   "source_path": null,
+   "licence": "MIT (this repository)",
+   "pointer": false
+  },
+  {
+   "name": "style-menu",
+   "category": "edit-videos",
+   "path": "skills/edit-videos/style-menu",
+   "what": "A page that shows every video-editor style and graphic, moving, so you can pick",
+   "needs": "video-editor",
    "source": null,
    "commit": null,
    "source_path": null,
@@ -635,6 +664,18 @@
    "pointer": false
   },
   {
+   "name": "claude-video",
+   "category": "watch-videos",
+   "path": "skills/watch-videos/claude-video",
+   "what": "Ask questions about any link or file. Frames plus transcript, all on the computer",
+   "needs": "video-editor for videos without captions",
+   "source": "https://github.com/bradautomates/claude-video",
+   "commit": "03ceb42f7fa2c4439aca01752118044baabffb8f",
+   "source_path": "skills/watch",
+   "licence": "MIT",
+   "pointer": false
+  },
+  {
    "name": "watch-video",
    "category": "watch-videos",
    "path": "skills/watch-videos/watch-video",
@@ -799,6 +840,138 @@
    "source": "https://github.com/gmidave/ai-motion-studio",
    "commit": "749a2ed51f5e18c78816aa4c536bf24c218c3e25",
    "source_path": "skills/3d-and-cad",
+   "licence": "MIT",
+   "pointer": false
+  },
+  {
+   "name": "higgsfield",
+   "category": "higgsfield",
+   "path": "skills/higgsfield/higgsfield",
+   "what": "Start here: AI images, clips and sound, with the price and any upload approved first",
+   "needs": "Higgsfield account and credits",
+   "source": null,
+   "commit": null,
+   "source_path": null,
+   "licence": "MIT (this repository)",
+   "pointer": false
+  },
+  {
+   "name": "short-studio",
+   "category": "higgsfield",
+   "path": "skills/higgsfield/short-studio",
+   "what": "A short from a topic or script, with an AI presenter or a viral preset",
+   "needs": "Higgsfield connector and credits",
+   "source": null,
+   "commit": null,
+   "source_path": null,
+   "licence": "MIT (this repository)",
+   "pointer": false
+  },
+  {
+   "name": "higgsfield-generate",
+   "category": "higgsfield",
+   "path": "skills/higgsfield/higgsfield-generate",
+   "what": "Images, video, 3D and sound with any Higgsfield model, and how to prompt them",
+   "needs": "Higgsfield account and credits",
+   "source": "https://github.com/higgsfield-ai/skills",
+   "commit": "27000402070db19d958789d05b3b52b6f4718d7c",
+   "source_path": "higgsfield-generate",
+   "licence": "MIT",
+   "pointer": false
+  },
+  {
+   "name": "higgsfield-faceless-video",
+   "category": "higgsfield",
+   "path": "skills/higgsfield/higgsfield-faceless-video",
+   "what": "A finished narrated video with no presenter",
+   "needs": "Higgsfield account and credits",
+   "source": "https://github.com/higgsfield-ai/skills",
+   "commit": "27000402070db19d958789d05b3b52b6f4718d7c",
+   "source_path": "higgsfield-faceless-video",
+   "licence": "MIT",
+   "pointer": false
+  },
+  {
+   "name": "higgsfield-video-explainer",
+   "category": "higgsfield",
+   "path": "skills/higgsfield/higgsfield-video-explainer",
+   "what": "Old name that leads to higgsfield-faceless-video",
+   "needs": "Higgsfield account and credits",
+   "source": "https://github.com/higgsfield-ai/skills",
+   "commit": "27000402070db19d958789d05b3b52b6f4718d7c",
+   "source_path": "higgsfield-video-explainer",
+   "licence": "MIT",
+   "pointer": false
+  },
+  {
+   "name": "higgsfield-youtube-thumbnail",
+   "category": "higgsfield",
+   "path": "skills/higgsfield/higgsfield-youtube-thumbnail",
+   "what": "YouTube thumbnails and reel covers",
+   "needs": "Higgsfield account and credits",
+   "source": "https://github.com/higgsfield-ai/skills",
+   "commit": "27000402070db19d958789d05b3b52b6f4718d7c",
+   "source_path": "higgsfield-youtube-thumbnail",
+   "licence": "MIT",
+   "pointer": false
+  },
+  {
+   "name": "higgsfield-soul-id",
+   "category": "higgsfield",
+   "path": "skills/higgsfield/higgsfield-soul-id",
+   "what": "Train a face so a character stays the same. Only your own, or with that person's permission",
+   "needs": "Higgsfield account and credits",
+   "source": "https://github.com/higgsfield-ai/skills",
+   "commit": "27000402070db19d958789d05b3b52b6f4718d7c",
+   "source_path": "higgsfield-soul-id",
+   "licence": "MIT",
+   "pointer": false
+  },
+  {
+   "name": "higgsfield-brandkit",
+   "category": "higgsfield",
+   "path": "skills/higgsfield/higgsfield-brandkit",
+   "what": "A visual identity: logo, colours, type, mockups",
+   "needs": "Higgsfield account and credits",
+   "source": "https://github.com/higgsfield-ai/skills",
+   "commit": "27000402070db19d958789d05b3b52b6f4718d7c",
+   "source_path": "higgsfield-brandkit",
+   "licence": "MIT",
+   "pointer": false
+  },
+  {
+   "name": "higgsfield-product-photoshoot",
+   "category": "higgsfield",
+   "path": "skills/higgsfield/higgsfield-product-photoshoot",
+   "what": "Product photos for shops and adverts",
+   "needs": "Higgsfield account and credits",
+   "source": "https://github.com/higgsfield-ai/skills",
+   "commit": "27000402070db19d958789d05b3b52b6f4718d7c",
+   "source_path": "higgsfield-product-photoshoot",
+   "licence": "MIT",
+   "pointer": false
+  },
+  {
+   "name": "higgsfield-marketplace-cards",
+   "category": "higgsfield",
+   "path": "skills/higgsfield/higgsfield-marketplace-cards",
+   "what": "Product cards for marketplaces",
+   "needs": "Higgsfield account and credits",
+   "source": "https://github.com/higgsfield-ai/skills",
+   "commit": "27000402070db19d958789d05b3b52b6f4718d7c",
+   "source_path": "higgsfield-marketplace-cards",
+   "licence": "MIT",
+   "pointer": false
+  },
+  {
+   "name": "higgsfield-websites",
+   "category": "higgsfield",
+   "path": "skills/higgsfield/higgsfield-websites",
+   "what": "Build and publish websites and browser games",
+   "needs": "Higgsfield account and credits",
+   "source": "https://github.com/higgsfield-ai/skills",
+   "commit": "27000402070db19d958789d05b3b52b6f4718d7c",
+   "source_path": "higgsfield-websites",
    "licence": "MIT",
    "pointer": false
   },

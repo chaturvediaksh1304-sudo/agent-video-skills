@@ -1,6 +1,6 @@
 # Agent video skills
 
-98 skills that teach an AI agent to make and edit video, design sound, write captions, run a YouTube channel and make graphics. Sorted by what they do. Works with Claude Code, Codex, Cursor and any agent that can read files.
+112 skills that teach an AI agent to make and edit video, design sound, write captions, run a YouTube channel and make graphics. Sorted by what they do. Works with Claude Code, Codex, Cursor and any agent that can read files.
 
 **Give an agent this link and say:** "Read AGENTS.md in this repository, then use the right skill for my job."
 
@@ -42,11 +42,12 @@ python3 agent-video-skills/install.py install
 | Category | Skills | What for |
 |---|---|---|
 | [Make videos from code](skills/make-videos/README.md) | 20 | Launch films, product demos, explainers, animated B-roll and 99 art styles, all rendered from code. |
-| [Edit footage](skills/edit-videos/README.md) | 8 | Cut, tighten, reframe, grade and restyle recordings; turn long videos into shorts. |
+| [Edit footage](skills/edit-videos/README.md) | 10 | Cut, tighten, reframe, grade and restyle recordings; turn long videos into shorts. |
 | [Captions and transcripts](skills/captions/README.md) | 8 | Transcribe, time, translate, convert and burn in captions. |
 | [Sound, music and podcasts](skills/sound/README.md) | 11 | Make or find sounds, score a video, clean speech, mix and hit the right loudness. |
-| [Watch and study videos](skills/watch-videos/README.md) | 3 | Let an agent see a video: frames, transcript, pacing, hook. |
+| [Watch and study videos](skills/watch-videos/README.md) | 4 | Let an agent see a video: frames, transcript, pacing, hook. |
 | [AI-generated video and 3D](skills/ai-video/README.md) | 12 | Kling prompts and pipelines, open-source video models, image to 3D, CAD. |
+| [Higgsfield AI images and video](skills/higgsfield/README.md) | 11 | AI clips, presenters, thumbnails, product photos and brand looks made with Higgsfield. **Costs credits:** show the price and any upload first, and wait for a yes. |
 | [DaVinci Resolve editing](skills/davinci-resolve/README.md) | 12 | A first-pass editor inside DaVinci Resolve Studio. Non-commercial licence. |
 | [Run a YouTube channel](skills/youtube/README.md) | 11 | Ideas, scripts, titles, thumbnails, chapters, shorts and retention. |
 | [Graphics and web design](skills/design/README.md) | 8 | Posters, interfaces, generative art, themes, charts and scroll-through worlds. |
@@ -102,6 +103,8 @@ Cut, tighten, reframe, grade and restyle recordings; turn long videos into short
 | Skill | Use it for | Needs |
 |---|---|---|
 | [video-studio](skills/edit-videos/video-studio/SKILL.md) | Reels, shorts and interviews in 18 ready styles, captions, music, HDR phone footage, Higgsfield clips. First choice for your own recordings | faster-whisper for captions |
+| [video-editor](skills/edit-videos/video-editor/SKILL.md) | The full editor for your own recordings: rough cut, storyboard, 26 animated graphics, 18 styles, captions, music, and a review page where you approve each step | `ve.py setup`, about 5 GB, on a computer |
+| [style-menu](skills/edit-videos/style-menu/SKILL.md) | A page that shows every video-editor style and graphic, moving, so you can pick | video-editor |
 | [video-use](skills/edit-videos/video-use/SKILL.md) | Edit any footage by conversation: cut, grade, overlay, subtitle | ElevenLabs key for transcription |
 | [cut-video](skills/edit-videos/cut-video/SKILL.md) | Tighten a long recording hard: silences, fillers, repeats | Best on a Mac. Its precise word aligner needs conda; without it, timing is rougher |
 | [clipify](skills/edit-videos/clipify/SKILL.md) | Pull the best moments out of a video, 16:9 to 9:16, word-by-word captions | Whisper |
@@ -154,6 +157,7 @@ Let an agent see a video: frames, transcript, pacing, hook.
 | Skill | Use it for | Needs |
 |---|---|---|
 | [watch](skills/watch-videos/watch/SKILL.md) | Watch a link or file as an editor: hook, cuts per minute, transcript, report | Groq or OpenAI key only if the video has no captions |
+| [claude-video](skills/watch-videos/claude-video/SKILL.md) | Ask questions about any link or file. Frames plus transcript, all on the computer | video-editor for videos without captions |
 | [watch-video](skills/watch-videos/watch-video/SKILL.md) | Notes from a video, only when `/watch-video` is typed | Groq or OpenAI key only if the video has no captions |
 | [video-perception](skills/watch-videos/video-perception/SKILL.md) | Deeper analysis through its own server: scenes, motion, silence | Its own server, see docs/SETUP.md |
 
@@ -175,6 +179,24 @@ Kling prompts and pipelines, open-source video models, image to 3D, CAD.
 | [kling-cli-install-china](skills/ai-video/kling-cli-install-china/SKILL.md) | Install the Kling program inside mainland China | Kling account |
 | [studio-ai-video-and-splatting](skills/ai-video/studio-ai-video-and-splatting/SKILL.md) | Local AI video and image-to-3D guide | NVIDIA graphics card |
 | [studio-3d-and-cad](skills/ai-video/studio-3d-and-cad/SKILL.md) | Blender, Three.js and CAD guide |  |
+
+### [Higgsfield AI images and video](skills/higgsfield/README.md)
+
+AI clips, presenters, thumbnails, product photos and brand looks made with Higgsfield. **Costs credits:** show the price and any upload first, and wait for a yes.
+
+| Skill | Use it for | Needs |
+|---|---|---|
+| [higgsfield](skills/higgsfield/higgsfield/SKILL.md) | Start here: AI images, clips and sound, with the price and any upload approved first | Higgsfield account and credits |
+| [short-studio](skills/higgsfield/short-studio/SKILL.md) | A short from a topic or script, with an AI presenter or a viral preset | Higgsfield connector and credits |
+| [higgsfield-generate](skills/higgsfield/higgsfield-generate/SKILL.md) | Images, video, 3D and sound with any Higgsfield model, and how to prompt them | Higgsfield account and credits |
+| [higgsfield-faceless-video](skills/higgsfield/higgsfield-faceless-video/SKILL.md) | A finished narrated video with no presenter | Higgsfield account and credits |
+| [higgsfield-video-explainer](skills/higgsfield/higgsfield-video-explainer/SKILL.md) | Old name that leads to higgsfield-faceless-video | Higgsfield account and credits |
+| [higgsfield-youtube-thumbnail](skills/higgsfield/higgsfield-youtube-thumbnail/SKILL.md) | YouTube thumbnails and reel covers | Higgsfield account and credits |
+| [higgsfield-soul-id](skills/higgsfield/higgsfield-soul-id/SKILL.md) | Train a face so a character stays the same. Only your own, or with that person's permission | Higgsfield account and credits |
+| [higgsfield-brandkit](skills/higgsfield/higgsfield-brandkit/SKILL.md) | A visual identity: logo, colours, type, mockups | Higgsfield account and credits |
+| [higgsfield-product-photoshoot](skills/higgsfield/higgsfield-product-photoshoot/SKILL.md) | Product photos for shops and adverts | Higgsfield account and credits |
+| [higgsfield-marketplace-cards](skills/higgsfield/higgsfield-marketplace-cards/SKILL.md) | Product cards for marketplaces | Higgsfield account and credits |
+| [higgsfield-websites](skills/higgsfield/higgsfield-websites/SKILL.md) | Build and publish websites and browser games | Higgsfield account and credits |
 
 ### [DaVinci Resolve editing](skills/davinci-resolve/README.md)
 

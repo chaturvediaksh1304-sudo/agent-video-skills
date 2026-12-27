@@ -1,6 +1,6 @@
 # Styles
 
-### video-studio (vertical, 1080x1920)
+### video-editor and video-studio (vertical, 1080x1920)
 
 Starred ones have been used on finished reels.
 

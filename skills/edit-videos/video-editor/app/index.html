@@ -1,0 +1,22 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Video editor</title><link rel="icon" href="data:,"><link rel="stylesheet" href="app.css"></head>
+<body>
+<header><h1 id="name"></h1><nav role="tablist"><button data-v="cut" role="tab">1 Cut</button><button data-v="board" role="tab">2 Storyboard</button><button data-v="edit" role="tab">3 Editor</button></nav><span id="saved" role="status"></span><select id="style" aria-label="Style"></select><button id="approve" class="go"></button></header>
+<div id="msg" role="alert" hidden></div>
+<main>
+<section id="v-cut">
+ <div class="top"><div class="screen"><video id="pv" playsinline preload="auto"></video></div>
+  <div class="side"><div class="shead"><h2>Transcript</h2><p id="cutinfo"></p></div><div id="words" tabindex="0" aria-label="Transcript. Select words, then remove or put back"></div><div id="wbar" hidden><span id="wsel"></span><button id="wcut">Remove</button><button id="wback">Put back</button><button id="wfix">Fix spelling</button></div></div>
+  <div class="side checks"><div class="shead"><h2>Worth a look</h2></div><div id="checks"></div></div></div>
+ <div class="bar"><button id="play" class="go">Play</button><label><input type="checkbox" id="skip" checked> Skip what's cut</label><button id="split">Split <kbd>S</kbd></button><button id="del">Remove clip <kbd>Del</kbd></button><button id="undo">Undo</button><button id="redo">Redo</button><span class="sp"></span><output id="time"></output><label class="z">Zoom <input id="zoom" type="range" min="0" max="100" value="0"></label></div>
+ <div id="tl"><div id="tlw"><canvas id="cv"></canvas></div></div>
+</section>
+<section id="v-board" hidden><div id="cards"></div><aside class="panel" id="bpanel"></aside></section>
+<section id="v-edit" hidden>
+ <div class="top"><div class="screen"><video id="ev" playsinline preload="auto"></video><p id="nopv"></p></div><aside class="panel" id="epanel"></aside>
+  <div class="side notes"><div class="shead"><h2>Notes</h2></div><form id="nform"><label for="ntext" id="nlabel"></label><textarea id="ntext" rows="2" placeholder="What should change here?"></textarea><button class="go">Add note</button></form><div id="notes"></div></div></div>
+ <div class="bar"><button id="eplay" class="go">Play</button><button id="prev">Previous beat</button><button id="next">Next beat</button><output id="etime"></output><span class="sp"></span><span id="stale"></span><button id="draft">Update preview</button><button id="final" class="go">Export full quality</button></div>
+ <div id="beats"></div><div id="exports"></div>
+</section>
+</main>
+<div id="job" hidden role="status"><span id="jobt"></span><progress id="jobp"></progress></div>
+<script src="app.js"></script></body></html>

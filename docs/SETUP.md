@@ -36,6 +36,8 @@ python3 install.py tools
 | Skill | Extra step |
 |---|---|
 | hyperframes | None. The first command downloads the program from npm. `npx hyperframes doctor` checks the computer. Turn off usage data with `npx hyperframes telemetry disable`, or set `DO_NOT_TRACK=1` |
+| video-editor | `python <skill folder>/scripts/ve.py setup`. About 5 GB in `~/video-studio`. style-menu, and claude-video for videos without captions, use the same setup |
+| higgsfield | `npm i -g @higgsfield/cli`, then the user signs in with `higgsfield auth login` |
 | lemo-opuscar | `sh <skill folder>/scripts/setup.sh`, then the same with `deps`; later `deps voice` or `deps music`. Downloads the style library to `~/lemo-opuscar` |
 | shorts | `npm install` inside `shorts/remotion` |
 | video-use | `uv sync` or `pip install -e .` inside the skill folder, plus an ElevenLabs key |

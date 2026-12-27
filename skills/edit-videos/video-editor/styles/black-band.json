@@ -1,0 +1,54 @@
+{
+ "id": "black-band",
+ "name": "Black Band 4:5",
+ "group": "Your approved styles",
+ "about": "4:5 picture centred between solid black bands. Photos sit still on black when a place is named.",
+ "best_for": "Street interviews, tips, anything with photos",
+ "size": [
+  1080,
+  1920
+ ],
+ "fps": 30,
+ "colors": {
+  "bg": "#000000",
+  "accent": "#FFC82E",
+  "ink": "#FFFFFF",
+  "dark": "#1B1B1F",
+  "panel": "#1B1B1F"
+ },
+ "fonts": {
+  "display": "Montserrat Black",
+  "body": "Montserrat ExtraBold"
+ },
+ "zone": {
+  "x": 80,
+  "y": 480,
+  "w": 920,
+  "h": 620
+ },
+ "captions": {
+  "font": "Montserrat Black",
+  "size": 74,
+  "y": 1365,
+  "width": 930,
+  "max_words": 3,
+  "color": "#FFFFFF",
+  "active": "#FFC82E",
+  "outline": 7,
+  "shadow": 3
+ },
+ "music": {
+  "gain_db": -9,
+  "duck": false,
+  "smooth": true,
+  "fade_out": 2.4
+ },
+ "frame": {
+  "x": 0,
+  "y": 285,
+  "w": 1080,
+  "h": 1350
+ },
+ "name_y": 1130,
+ "big": 104
+}

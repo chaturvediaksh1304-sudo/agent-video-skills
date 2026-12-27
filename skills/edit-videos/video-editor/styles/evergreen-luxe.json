@@ -1,0 +1,69 @@
+{
+ "id": "evergreen-luxe",
+ "name": "Evergreen Luxe",
+ "group": "Polished and technical",
+ "about": "High-contrast serif in champagne on deep green, with a fine gold edge.",
+ "best_for": "Galas, awards, alumni, donors",
+ "size": [
+  1080,
+  1920
+ ],
+ "fps": 30,
+ "colors": {
+  "bg": "#10322A",
+  "accent": "#E3C58B",
+  "ink": "#FBF6EA",
+  "dark": "#10322A",
+  "panel": "#1A463B"
+ },
+ "fonts": {
+  "display": "Abril Fatface",
+  "body": "Poppins SemiBold"
+ },
+ "zone": {
+  "x": 70,
+  "y": 120,
+  "w": 940,
+  "h": 330
+ },
+ "captions": {
+  "max_words": 4,
+  "width": 940,
+  "outline": 0,
+  "shadow": 0,
+  "font": "Abril Fatface",
+  "size": 70,
+  "y": 1690,
+  "color": "#FBF6EA",
+  "active": "#E3C58B",
+  "pop": false
+ },
+ "music": {
+  "gain_db": -9,
+  "duck": true,
+  "smooth": true,
+  "fade_out": 1.8
+ },
+ "preview": [
+  "hook",
+  {
+   "tag": "",
+   "line1": "An evening of",
+   "line2": "discovery"
+  }
+ ],
+ "frame": {
+  "x": 110,
+  "y": 500,
+  "w": 860,
+  "h": 1070,
+  "radius": 2,
+  "border": 4
+ },
+ "big": 116,
+ "radius": 2,
+ "name_y": 1380,
+ "scrim": 0,
+ "shadow": false,
+ "speed": 1.3
+}

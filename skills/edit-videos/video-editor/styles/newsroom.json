@@ -1,0 +1,60 @@
+{
+ "id": "newsroom",
+ "name": "Newsroom",
+ "group": "Polished and technical",
+ "about": "Heavy black headlines and a red tag, captions on a white strip. Reads as a report.",
+ "best_for": "Updates, explainers, campus news",
+ "size": [
+  1080,
+  1920
+ ],
+ "fps": 30,
+ "colors": {
+  "bg": "#FFFFFF",
+  "accent": "#FF5A57",
+  "ink": "#FFFFFF",
+  "dark": "#FFFFFF",
+  "panel": "#15181D"
+ },
+ "fonts": {
+  "display": "Archivo Black",
+  "body": "Poppins SemiBold"
+ },
+ "zone": {
+  "x": 50,
+  "y": 230,
+  "w": 980,
+  "h": 430
+ },
+ "captions": {
+  "max_words": 4,
+  "width": 940,
+  "outline": 0,
+  "shadow": 0,
+  "font": "Archivo Black",
+  "size": 58,
+  "y": 1480,
+  "color": "#15181D",
+  "mode": "block",
+  "box": "#FFFFFF",
+  "pad": 22,
+  "pop": false
+ },
+ "music": {
+  "gain_db": -9,
+  "duck": true,
+  "smooth": true,
+  "fade_out": 1.8
+ },
+ "preview": [
+  "lower-third",
+  {
+   "name": "Jonathan Hughes",
+   "role": "Graduate student, Neuroscience"
+  }
+ ],
+ "big": 100,
+ "radius": 0,
+ "name_y": 1230,
+ "scrim": 0.6
+}

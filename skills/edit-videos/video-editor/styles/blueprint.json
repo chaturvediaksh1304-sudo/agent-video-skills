@@ -1,0 +1,71 @@
+{
+ "id": "blueprint",
+ "name": "Blueprint",
+ "group": "Polished and technical",
+ "about": "White technical lettering on blueprint blue, everything square and measured.",
+ "best_for": "Engineering, research, how it works",
+ "size": [
+  1080,
+  1920
+ ],
+ "fps": 30,
+ "colors": {
+  "bg": "#123C7C",
+  "accent": "#FFD166",
+  "ink": "#FFFFFF",
+  "dark": "#123C7C",
+  "panel": "#0C2C5E"
+ },
+ "fonts": {
+  "display": "Space Mono Bold",
+  "body": "Space Mono Bold"
+ },
+ "zone": {
+  "x": 60,
+  "y": 110,
+  "w": 960,
+  "h": 500
+ },
+ "captions": {
+  "max_words": 3,
+  "width": 940,
+  "outline": 0,
+  "shadow": 0,
+  "font": "Space Mono Bold",
+  "size": 60,
+  "y": 1700,
+  "color": "#FFFFFF",
+  "active": "#FFD166"
+ },
+ "music": {
+  "gain_db": -9,
+  "duck": true,
+  "smooth": true,
+  "fade_out": 1.8
+ },
+ "preview": [
+  "steps",
+  {
+   "title": "Study design",
+   "items": [
+    "Measure",
+    "Change one thing",
+    "Measure again"
+   ]
+  }
+ ],
+ "frame": {
+  "x": 60,
+  "y": 640,
+  "w": 960,
+  "h": 920,
+  "radius": 0,
+  "border": 4
+ },
+ "big": 86,
+ "tracking": "-.03em",
+ "radius": 0,
+ "name_y": 1400,
+ "scrim": 0,
+ "shadow": false
+}

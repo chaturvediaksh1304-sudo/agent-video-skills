@@ -1,0 +1,72 @@
+{
+ "id": "comic-pop",
+ "name": "Comic Pop",
+ "group": "Playful",
+ "about": "Loud comic lettering on bright yellow, video in a thick red panel.",
+ "best_for": "Challenges, jokes, reactions",
+ "size": [
+  1080,
+  1920
+ ],
+ "fps": 30,
+ "colors": {
+  "bg": "#FFD21F",
+  "accent": "#E5322D",
+  "ink": "#141414",
+  "dark": "#FFFFFF",
+  "panel": "#FFFFFF"
+ },
+ "fonts": {
+  "display": "Bangers",
+  "body": "Poppins SemiBold"
+ },
+ "zone": {
+  "x": 60,
+  "y": 110,
+  "w": 960,
+  "h": 340
+ },
+ "captions": {
+  "max_words": 3,
+  "width": 940,
+  "outline": 0,
+  "shadow": 0,
+  "font": "Bangers",
+  "size": 104,
+  "y": 1690,
+  "color": "#141414",
+  "active": "#E5322D",
+  "case": "upper"
+ },
+ "music": {
+  "gain_db": -9,
+  "duck": true,
+  "smooth": true,
+  "fade_out": 1.8
+ },
+ "preview": [
+  "hook",
+  {
+   "tag": "Plot twist",
+   "line1": "Who knows campus",
+   "line2": "better?"
+  }
+ ],
+ "frame": {
+  "x": 70,
+  "y": 500,
+  "w": 940,
+  "h": 1040,
+  "radius": 10,
+  "border": 14
+ },
+ "caps": true,
+ "tracking": ".02em",
+ "big": 150,
+ "name_y": 1360,
+ "scrim": 0,
+ "shadow": false,
+ "speed": 0.8,
+ "ease": "back.out(1.7)",
+ "radius": 8
+}

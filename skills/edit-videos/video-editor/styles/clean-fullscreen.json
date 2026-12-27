@@ -1,0 +1,47 @@
+{
+ "id": "clean-fullscreen",
+ "name": "Clean Fullscreen",
+ "group": "Your approved styles",
+ "about": "The footage fills the screen. Bold white captions, the spoken word in gold, nothing else in the way.",
+ "best_for": "Vertical interviews and talking heads",
+ "size": [
+  1080,
+  1920
+ ],
+ "fps": 30,
+ "colors": {
+  "bg": "#3F0038",
+  "accent": "#FFC82E",
+  "ink": "#FFFFFF",
+  "dark": "#1B1B1F",
+  "panel": "#3F0038"
+ },
+ "fonts": {
+  "display": "Montserrat Black",
+  "body": "Montserrat ExtraBold"
+ },
+ "zone": {
+  "x": 70,
+  "y": 250,
+  "w": 940,
+  "h": 440
+ },
+ "captions": {
+  "font": "Montserrat Black",
+  "size": 75,
+  "y": 1415,
+  "width": 920,
+  "max_words": 3,
+  "color": "#FFFFFF",
+  "active": "#FFC82E",
+  "outline": 7,
+  "shadow": 3
+ },
+ "music": {
+  "gain_db": -9,
+  "duck": true,
+  "smooth": true,
+  "fade_out": 1.8
+ },
+ "big": 100
+}

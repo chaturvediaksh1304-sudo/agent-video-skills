@@ -1,0 +1,67 @@
+{
+ "id": "retro-sunset",
+ "name": "Retro Sunset",
+ "group": "Playful",
+ "about": "Rounded seventies type in cream and orange on warm brown, big soft corners.",
+ "best_for": "Throwbacks, club events, food",
+ "size": [
+  1080,
+  1920
+ ],
+ "fps": 30,
+ "colors": {
+  "bg": "#4A2116",
+  "accent": "#FF9B42",
+  "ink": "#FFE9C7",
+  "dark": "#4A2116",
+  "panel": "#6B3222"
+ },
+ "fonts": {
+  "display": "Righteous",
+  "body": "Poppins SemiBold"
+ },
+ "zone": {
+  "x": 60,
+  "y": 120,
+  "w": 960,
+  "h": 340
+ },
+ "captions": {
+  "max_words": 3,
+  "width": 940,
+  "outline": 0,
+  "shadow": 0,
+  "font": "Righteous",
+  "size": 84,
+  "y": 1680,
+  "color": "#FFE9C7",
+  "active": "#FF9B42"
+ },
+ "music": {
+  "gain_db": -9,
+  "duck": true,
+  "smooth": true,
+  "fade_out": 1.8
+ },
+ "preview": [
+  "hook",
+  {
+   "tag": "Side A",
+   "line1": "Good questions,",
+   "line2": "good people"
+  }
+ ],
+ "frame": {
+  "x": 70,
+  "y": 510,
+  "w": 940,
+  "h": 1010,
+  "radius": 120,
+  "border": 10
+ },
+ "big": 112,
+ "radius": 40,
+ "name_y": 1300,
+ "scrim": 0,
+ "shadow": false
+}

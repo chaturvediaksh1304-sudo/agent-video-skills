@@ -1,0 +1,67 @@
+{
+ "id": "campus-gold",
+ "name": "Campus Gold",
+ "group": "Polished and technical",
+ "about": "Your CMU colours flipped: maroon type on gold, with a maroon-edged picture.",
+ "best_for": "Anything CMU that should not look like the last one",
+ "size": [
+  1080,
+  1920
+ ],
+ "fps": 30,
+ "colors": {
+  "bg": "#FFC82E",
+  "accent": "#6A0032",
+  "ink": "#3F0038",
+  "dark": "#FFFFFF",
+  "panel": "#FFFFFF"
+ },
+ "fonts": {
+  "display": "Montserrat Black",
+  "body": "Montserrat ExtraBold"
+ },
+ "zone": {
+  "x": 60,
+  "y": 110,
+  "w": 960,
+  "h": 330
+ },
+ "captions": {
+  "max_words": 3,
+  "width": 940,
+  "outline": 0,
+  "shadow": 0,
+  "font": "Montserrat Black",
+  "size": 74,
+  "y": 1690,
+  "color": "#3F0038",
+  "active": "#A3123F"
+ },
+ "music": {
+  "gain_db": -9,
+  "duck": true,
+  "smooth": true,
+  "fade_out": 1.8
+ },
+ "preview": [
+  "hook",
+  {
+   "tag": "Fire Up Chips",
+   "line1": "Students who",
+   "line2": "make it happen"
+  }
+ ],
+ "frame": {
+  "x": 60,
+  "y": 490,
+  "w": 960,
+  "h": 1070,
+  "radius": 30,
+  "border": 10
+ },
+ "big": 98,
+ "name_y": 1370,
+ "scrim": 0,
+ "shadow": false,
+ "photo_bg": "#3F0038"
+}

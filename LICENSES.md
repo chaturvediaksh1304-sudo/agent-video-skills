@@ -2,7 +2,7 @@
 
 Each skill keeps the licence its author gave it. The licence text is in the skill's folder where the author supplied one.
 
-Written for this collection and MIT licensed (see [LICENSE](LICENSE)): `video-studio`, `openverse-audio`, `hook-forge`, `skill-library`, `install.py`, `library.py` and the guides in `docs/`.
+Written for this collection and MIT licensed (see [LICENSE](LICENSE)): `video-studio`, `video-editor`, `style-menu`, `short-studio`, `higgsfield`, `openverse-audio`, `hook-forge`, `skill-library`, `install.py`, `library.py` and the guides in `docs/`.
 
 <!-- sources -->
 | Original repository | Licence | Skills |
@@ -24,9 +24,11 @@ Written for this collection and MIT licensed (see [LICENSE](LICENSE)): `video-st
 | [kwindla/skill-caption-clip](https://github.com/kwindla/skill-caption-clip/tree/626bc3221cec07bf439c6be214bbf3da317d44da) | none given | caption-clip |
 | [Leonxlnx/earshot](https://github.com/Leonxlnx/earshot/tree/613c86743cc912c1dbbbf7a8c54ac472184b5b05) | MIT | earshot, real-sound |
 | [taoufik123-collab/claude-watch](https://github.com/taoufik123-collab/claude-watch/tree/7711231e4c47e5d4e06bcf5326c4abf5b70ab4a9) | MIT | watch |
+| [bradautomates/claude-video](https://github.com/bradautomates/claude-video/tree/03ceb42f7fa2c4439aca01752118044baabffb8f) | MIT | claude-video |
 | [Newuxtreme/watch-video-skill](https://github.com/Newuxtreme/watch-video-skill/tree/16313155ba87c22397ed20634766cb0606e2dbaa) | MIT | watch-video |
 | [jordanrendric/claude-video-vision](https://github.com/jordanrendric/claude-video-vision/tree/4a4f99016f249a24018cd19b66531ebbcd58024b) | MIT | video-perception |
 | [wangdinwei/kling-ai-skills](https://github.com/wangdinwei/kling-ai-skills/tree/ea8593c909a0d2767322aba18f7914d232295cc7) | MIT | kling-prompt-quality-gate, kling-prompt-post-enhance, kling-cross-shot-consistency-prompt, kling-character-image-pipeline, kling-character-image-workflow, kling-duration-rounding, kling-lipsync-mv-assembly, kling-turbo-trial-video-pipeline, kling-api-balance-query, kling-cli-install-china |
+| [higgsfield-ai/skills](https://github.com/higgsfield-ai/skills/tree/27000402070db19d958789d05b3b52b6f4718d7c) | MIT | higgsfield-generate, higgsfield-faceless-video, higgsfield-video-explainer, higgsfield-youtube-thumbnail, higgsfield-soul-id, higgsfield-brandkit, higgsfield-product-photoshoot, higgsfield-marketplace-cards, higgsfield-websites |
 | [appariciojunior/video-editor-skills](https://github.com/appariciojunior/video-editor-skills/tree/6709678d7d5b169149e13480428e12b0f09a47f0) | CC BY-NC 4.0 (non-commercial) | video-editor-setup, edit-video, rough-cut, vlog-pacing, broll, captions, motion-overlays, figma-roundtrip, music-and-sound, voice-and-audio, youtube-export, resolve-scripting |
 | [Jakeschincariol/youtube-agent-skill](https://github.com/Jakeschincariol/youtube-agent-skill/tree/a2feb2104981a375ffd4f87ee04f4f5344ac43c6) | MIT | yt-viral, yt-plan, yt-script, yt-package, yt-edit, yt-shorts, yt-seo, yt-chapters, yt-comment, yt-retention, yt-audit |
 | [anthropics/skills](https://github.com/anthropics/skills/tree/719bc4d770751e89b8937629f83a2f87bcdef070) | Apache-2.0 | canvas-design, frontend-design, algorithmic-art, theme-factory, slack-gif-creator |
@@ -41,7 +43,7 @@ Written for this collection and MIT licensed (see [LICENSE](LICENSE)): `video-st
 
 **Not copied here:** `real-sfx`, `hyperframes-to-after-effects` and `caption-clip` have no licence. Their folders only point to the original.
 
-**Sounds left out:** `media-use` and `video-shotcraft` came with Pixabay and Mixkit files that may be used in videos but not hosted again. `get_sounds.py` in each folder fetches them from the author's repository; `install.py` runs it for you.
+**Sounds left out:** `media-use` and `video-shotcraft` came with Pixabay and Mixkit files that may be used in videos but not hosted again. `get_sounds.py` in each folder fetches them from the author's repository; `install.py` runs it for you. `video-editor` downloads its fonts (Open Font License or Apache-2.0), Pixabay sounds and GSAP during its own `setup`.
 
 **Used by some skills, with their own terms:** Remotion is free for individuals and small teams and paid for larger companies.
 

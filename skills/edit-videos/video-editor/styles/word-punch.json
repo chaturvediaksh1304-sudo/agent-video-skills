@@ -1,0 +1,53 @@
+{
+ "id": "word-punch",
+ "name": "Word Punch",
+ "group": "New styles",
+ "about": "One or two huge condensed words at a time, right over the picture. Fast and loud.",
+ "best_for": "Hooks, hype, short energetic cuts",
+ "size": [
+  1080,
+  1920
+ ],
+ "fps": 30,
+ "colors": {
+  "bg": "#101010",
+  "accent": "#FF4B2B",
+  "ink": "#FFFFFF",
+  "dark": "#101010",
+  "panel": "#101010"
+ },
+ "fonts": {
+  "display": "Anton",
+  "body": "Poppins SemiBold"
+ },
+ "zone": {
+  "x": 60,
+  "y": 220,
+  "w": 960,
+  "h": 560
+ },
+ "captions": {
+  "font": "Anton",
+  "size": 168,
+  "y": 1300,
+  "width": 960,
+  "max_words": 2,
+  "color": "#FFFFFF",
+  "active": "#FF4B2B",
+  "outline": 0,
+  "shadow": 6,
+  "case": "upper",
+  "outline_color": "#101010"
+ },
+ "music": {
+  "gain_db": -9,
+  "duck": true,
+  "smooth": true,
+  "fade_out": 1.8
+ },
+ "caps": true,
+ "tracking": "0",
+ "big": 170,
+ "speed": 0.8,
+ "ease": "back.out(1.5)"
+}

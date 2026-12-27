@@ -1,0 +1,60 @@
+{
+ "id": "stadium",
+ "name": "Stadium",
+ "group": "New styles",
+ "about": "Tall condensed type in white and volt on near-black, video in a wide window.",
+ "best_for": "Events, sports, countdowns, results",
+ "size": [
+  1080,
+  1920
+ ],
+ "fps": 30,
+ "colors": {
+  "bg": "#0B0F0C",
+  "accent": "#C8F031",
+  "ink": "#FFFFFF",
+  "dark": "#0B0F0C",
+  "panel": "#18211A"
+ },
+ "fonts": {
+  "display": "Bebas Neue",
+  "body": "Poppins SemiBold"
+ },
+ "zone": {
+  "x": 60,
+  "y": 130,
+  "w": 960,
+  "h": 430
+ },
+ "captions": {
+  "font": "Bebas Neue",
+  "size": 112,
+  "y": 1650,
+  "width": 980,
+  "max_words": 4,
+  "color": "#FFFFFF",
+  "active": "#C8F031",
+  "outline": 0,
+  "shadow": 0,
+  "case": "upper"
+ },
+ "music": {
+  "gain_db": -9,
+  "duck": true,
+  "smooth": true,
+  "fade_out": 1.8
+ },
+ "frame": {
+  "x": 40,
+  "y": 600,
+  "w": 1000,
+  "h": 940,
+  "radius": 28
+ },
+ "caps": true,
+ "tracking": ".01em",
+ "big": 190,
+ "name_y": 1420,
+ "scrim": 0,
+ "shadow": false
+}

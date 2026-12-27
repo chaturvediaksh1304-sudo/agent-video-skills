@@ -1,0 +1,58 @@
+{
+ "id": "maroon-square",
+ "name": "Maroon Square",
+ "group": "Your approved styles",
+ "about": "Square video with a gold edge on CMU maroon. Question above, captions below, name labels on the frame.",
+ "best_for": "Landscape footage, Q&A, two people",
+ "size": [
+  1080,
+  1920
+ ],
+ "fps": 30,
+ "colors": {
+  "bg": "#3F0038",
+  "accent": "#FFC82E",
+  "ink": "#FFFFFF",
+  "dark": "#1B1B1F",
+  "panel": "#3F0038"
+ },
+ "fonts": {
+  "display": "Montserrat Black",
+  "body": "Montserrat ExtraBold"
+ },
+ "zone": {
+  "x": 50,
+  "y": 120,
+  "w": 980,
+  "h": 285
+ },
+ "captions": {
+  "font": "Montserrat Black",
+  "size": 78,
+  "y": 1543,
+  "width": 980,
+  "max_words": 3,
+  "color": "#FFFFFF",
+  "active": "#FFC82E",
+  "outline": 5,
+  "outline_color": "#1B1B1F",
+  "shadow": 3
+ },
+ "music": {
+  "gain_db": -7,
+  "duck": true,
+  "smooth": false,
+  "fade_out": 1.5
+ },
+ "frame": {
+  "x": 60,
+  "y": 430,
+  "w": 960,
+  "h": 960,
+  "radius": 34,
+  "border": 6
+ },
+ "name_y": 1338,
+ "big": 92,
+ "scrim": 0
+}

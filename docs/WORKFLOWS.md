@@ -44,6 +44,8 @@ earshot critique renders/film.mp4
 4. **Show the cut as a list and wait for a yes.**
 5. `render --draft`, look at the frame sheet, fix, then `render`.
 
+With **video-editor** instead: `ve.py new`, `roughcut`, `serve` for the user to review the cut, `storyboard`, a second approval, `render --draft`, then `render`.
+
 ### C. Long video to shorts
 
 1. Transcribe. `yt-shorts` or `shorts` picks moments that stand alone.

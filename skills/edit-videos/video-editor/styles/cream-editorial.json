@@ -1,0 +1,61 @@
+{
+ "id": "cream-editorial",
+ "name": "Cream Editorial",
+ "group": "New styles",
+ "about": "A framed picture on cream paper with a serif headline. Reads like a magazine page.",
+ "best_for": "Profiles, announcements, thoughtful stories",
+ "size": [
+  1080,
+  1920
+ ],
+ "fps": 30,
+ "colors": {
+  "bg": "#F3EDE2",
+  "accent": "#B4532A",
+  "ink": "#221C17",
+  "dark": "#F3EDE2",
+  "panel": "#E6DCCB"
+ },
+ "fonts": {
+  "display": "DM Serif Display",
+  "body": "Poppins SemiBold"
+ },
+ "zone": {
+  "x": 80,
+  "y": 110,
+  "w": 920,
+  "h": 330
+ },
+ "captions": {
+  "font": "DM Serif Display",
+  "size": 70,
+  "y": 1665,
+  "width": 920,
+  "max_words": 5,
+  "color": "#221C17",
+  "active": "#B4532A",
+  "outline": 0,
+  "shadow": 0,
+  "pop": false
+ },
+ "music": {
+  "gain_db": -9,
+  "duck": true,
+  "smooth": true,
+  "fade_out": 1.8
+ },
+ "frame": {
+  "x": 80,
+  "y": 470,
+  "w": 920,
+  "h": 1080,
+  "radius": 6
+ },
+ "photo_bg": "#F3EDE2",
+ "radius": 6,
+ "name_y": 1420,
+ "big": 112,
+ "scrim": 0,
+ "shadow": false,
+ "speed": 1.25
+}

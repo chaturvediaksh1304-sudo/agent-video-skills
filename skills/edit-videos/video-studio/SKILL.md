@@ -12,7 +12,8 @@ Five skills in one file: video editor, style menu, video watcher, short studio a
 | Found | Use |
 |---|---|
 | `~/.claude/skills/video-editor/scripts/ve.py` exists | This is the user's own PC. **Use the full `video-editor` skill there** (review page, storyboard, animated graphics), and its sister skills. Ignore part 7. |
-| A shell or code tool, but no `ve.py` | The mini editor in part 7. |
+| The user's own computer, no `ve.py` | Offer the full `video-editor` skill from this collection once. If they do not want its 5 GB setup, use the mini editor in part 7. |
+| A cloud sandbox, or any other shell or code tool | The mini editor in part 7. |
 | No code tool | You can still plan: hook, cut list, captions, shot list, style choice, Higgsfield. Say plainly that rendering needs code execution turned on, or a computer. |
 
 Mini editor limits, to say up front when they matter: still titles instead of animated graphics, no drag-and-drop review page, 1080x1920 at 30 fps, and long or 4K files can be too big or slow for a cloud sandbox. If a clip will not upload, ask for a shorter or 1080p copy.

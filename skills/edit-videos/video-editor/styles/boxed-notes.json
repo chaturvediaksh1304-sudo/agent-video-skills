@@ -1,0 +1,48 @@
+{
+ "id": "boxed-notes",
+ "name": "Boxed Notes",
+ "group": "New styles",
+ "about": "Quiet full-screen footage with captions in a dark box, a few words at a time, no highlight.",
+ "best_for": "Tutorials, screen recordings, calm speakers",
+ "size": [
+  1080,
+  1920
+ ],
+ "fps": 30,
+ "colors": {
+  "bg": "#15171C",
+  "accent": "#8AB4FF",
+  "ink": "#FFFFFF",
+  "dark": "#0D1016",
+  "panel": "#15171C"
+ },
+ "fonts": {
+  "display": "Poppins Black",
+  "body": "Poppins SemiBold"
+ },
+ "zone": {
+  "x": 70,
+  "y": 220,
+  "w": 940,
+  "h": 520
+ },
+ "captions": {
+  "font": "Poppins SemiBold",
+  "size": 54,
+  "y": 1440,
+  "width": 900,
+  "max_words": 5,
+  "color": "#FFFFFF",
+  "mode": "block",
+  "box": "#15171C",
+  "pad": 22,
+  "pop": false
+ },
+ "music": {
+  "gain_db": -9,
+  "duck": true,
+  "smooth": true,
+  "fade_out": 1.8
+ },
+ "big": 96
+}
